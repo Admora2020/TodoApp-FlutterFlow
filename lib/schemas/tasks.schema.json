@@ -1,0 +1,33 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Tasks",
+  "type": "object",
+  "properties": {
+    "task_id": {
+      "type": "string",
+      "description": "Unique task ID"
+    },
+    "title": {
+      "type": "string",
+      "description": "Task title or name"
+    },
+    "description": {
+      "type": "string",
+      "description": "Details of the task"
+    },
+    "completed": {
+      "type": "boolean",
+      "description": "Whether the task is done"
+    },
+    "created_time": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When the task was created"
+    },
+    "user_id": {
+      "type": "string",
+      "description": "Reference to the user who owns the task"
+    }
+  },
+  "required": ["task_id", "title", "completed", "created_time"]
+}
