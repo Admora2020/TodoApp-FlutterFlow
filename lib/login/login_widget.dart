@@ -89,7 +89,7 @@ class _LoginWidgetState extends State<LoginWidget>
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Align(
-                      alignment: AlignmentDirectional(-1.0, 1.0),
+                      alignment: AlignmentDirectional(0.0, 0.0),
                       child: ClipRRect(
                         borderRadius: BorderRadius.circular(18.0),
                         child: Image.asset(
